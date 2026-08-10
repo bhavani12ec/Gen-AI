@@ -41,8 +41,37 @@
 # if it matches print the password and proceed ahead 
 # if not ask the same user to enter the password again    
 
-mypass = "Test"
-user_pass = " "
-while user_pass != mypass:
-    user_pass = input("Enter your password:")
-print("correct password")    
+# mypass = "Test"
+# user_pass = " "
+# while user_pass != mypass:
+#     user_pass = input("Enter your password:")
+# print("correct password")    
+
+
+#write a ATM pin program, where you need to check if the original password matches 
+# with the one entered by the user
+#use loop,conditioning and break
+
+# mypin = "12345"
+# attempts =0
+# max_attempts=3
+
+# while attempts < max_attempts:
+#         user_pin = input("Enter your pin:")
+#         if user_pin == mypin:
+#             print("Login successful")
+#             break
+#         else:
+#               print("Enter the correct pin:")   
+#               attempts = attempts+1
+
+#using for loop
+
+mypin="12345"
+#while True:
+user_pin = input("Enter your pin:")
+if user_pin == mypin:
+    print("Login success:")
+    #break
+else:
+    print("Enter the correct pin")
